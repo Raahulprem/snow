@@ -1,0 +1,68 @@
+[
+    {
+      "id": 1,
+      "campaignName": "Spring Sale Campaign",
+      "OrganisationName": "Acme Corp",
+      "campaignSubject": "Exciting Spring Discounts Await!",
+      "followUpFrequency": "Weekly",
+      "noOfRounds": 3,
+      "gapBetweenRounds": 7,
+      "startTime": "09:00:00",
+      "endTime": "12:00:00",
+      "emailsPerRound": 50,
+      "esp": "google"
+    },
+    {
+      "id": 2,
+      "campaignName": "Summer Promo Campaign",
+      "OrganisationName": "TechZone",
+      "campaignSubject": "Get Ready for Summer Savings!",
+      "followUpFrequency": "Daily",
+      "noOfRounds": 2,
+      "gapBetweenRounds": 14,
+      "startTime": "09:00:00",
+      "endTime": "09:00:00",
+      "emailsPerRound": 75,
+      "esp": "outlook"
+    },
+    {
+      "id": 3,
+      "campaignName": "Back to School Campaign",
+      "OrganisationName": "EduLearn",
+      "campaignSubject": "Prepare for the New School Year!",
+      "followUpFrequency": "Monthly",
+      "noOfRounds": 4,
+      "gapBetweenRounds": 30,
+      "startTime": "09:00:00",
+      "endTime": "09:00:00",
+      "emailsPerRound": 40,
+      "esp": "google"
+    },
+    {
+      "id": 4,
+      "campaignName": "Holiday Promotion Campaign",
+      "OrganisationName": "Festive Deals",
+      "campaignSubject": "Exclusive Holiday Offers Just for You!",
+      "followUpFrequency": "Weekly",
+      "noOfRounds": 5,
+      "gapBetweenRounds": 7,
+      "startTime": "09:00:00",
+      "endTime": "09:00:00",
+      "emailsPerRound": 100,
+      "esp": "outlook"
+    },
+    {
+      "id": 5,
+      "campaignName": "New Year Resolution Campaign",
+      "OrganisationName": "FitLife",
+      "campaignSubject": "Kickstart Your New Year with Us!",
+      "followUpFrequency": "Weekly",
+      "noOfRounds": 6,
+      "gapBetweenRounds": 14,
+      "startTime": "09:00:00",
+      "endTime": "09:00:00",
+      "emailsPerRound": 80,
+      "esp": "google"
+    }
+  ]
+  

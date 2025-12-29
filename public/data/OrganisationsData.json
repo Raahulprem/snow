@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "userName": "Byju's",
+    "description": "Leading online education platform in India.",
+    "status": true,
+    "oAuthMailsActive": 8,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/byjus.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Google",
+    "mailBoxStatus": "oauth completed"
+  },
+  {
+    "id": 2,
+    "userName": "Ola",
+    "description": "Ride-hailing service and electric vehicle pioneer.",
+    "status": false,
+    "oAuthMailsActive": 5,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/ola.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Outlook",
+    "mailBoxStatus": "oauth completed"
+  },
+  {
+    "id": 3,
+    "userName": "Paytm",
+    "description": "Largest digital payments and financial services company.",
+    "status": true,
+    "oAuthMailsActive": 10,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/paytm.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Outlook",
+    "mailBoxStatus": "oauth completed"
+  },
+  {
+    "id": 4,
+    "userName": "Zomato",
+    "description": "Online food delivery and restaurant discovery platform.",
+    "status": false,
+    "oAuthMailsActive": 4,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/zomato.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Google",
+    "mailBoxStatus": "logged In"
+  },
+  {
+    "id": 5,
+    "userName": "Swiggy",
+    "description": "Popular food ordering and delivery platform.",
+    "status": true,
+    "oAuthMailsActive": 5,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/swiggy.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Outlook",
+    "mailBoxStatus": "inactive"
+  },
+  {
+    "id": 6,
+    "userName": "OYO",
+    "description": "Global hospitality and budget hotel chain.",
+    "status": false,
+    "oAuthMailsActive": 3,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/oyo.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Google",
+    "mailBoxStatus": "oauth completed"
+  },
+  {
+    "id": 7,
+    "userName": "Flipkart",
+    "description": "Leading e-commerce marketplace in India.",
+    "status": true,
+    "oAuthMailsActive": 6,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/flipkart.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Google",
+    "mailBoxStatus": "logged In"
+  },
+  {
+    "id": 8,
+    "userName": "Dream11",
+    "description": "India's largest fantasy sports platform.",
+    "status": false,
+    "oAuthMailsActive": 4,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/dream11.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Google",
+    "mailBoxStatus": "oauth completed"
+  },
+  {
+    "id": 9,
+    "userName": "Udaan",
+    "description": "B2B e-commerce platform transforming trade in India.",
+    "status": true,
+    "oAuthMailsActive": 8,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/udaan.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Outlook",
+    "mailBoxStatus": "oauth completed"
+  },
+  {
+    "id": 10,
+    "userName": "CureFit",
+    "description": "Health and fitness startup offering digital and physical services.",
+    "status": true,
+    "oAuthMailsActive": 2,
+    "oAuthMailsTotal": 10,
+    "companyLogo": "https://img.logo.dev/curefit.com?token=pk_J2rzKdguR4iYCPCRHcQyGQ",
+    "emailLogo": "Outlook",
+    "mailBoxStatus": "oauth completed"
+  }
+]

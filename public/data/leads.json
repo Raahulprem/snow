@@ -1,0 +1,33 @@
+[
+    {
+      "id": 1,
+      "email": "lead1@example.com",
+      "firstName": "John",
+      "lastName": "Doe",
+      "phoneNumber": "+123456789",
+      "company": "Company A",
+      "leadSource": "LinkedIn",
+      "status": "New"
+    },
+    {
+      "id": 2,
+      "email": "lead2@example.com",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "phoneNumber": "+987654321",
+      "company": "Company B",
+      "leadSource": "Website",
+      "status": "Contacted"
+    },
+    {
+      "id": 3,
+      "email": "lead3@example.com",
+      "firstName": "Alice",
+      "lastName": "Brown",
+      "phoneNumber": "+123123123",
+      "company": "Company C",
+      "leadSource": "Referral",
+      "status": "Qualified"
+    }
+  ]
+  
